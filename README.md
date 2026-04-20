@@ -22,7 +22,7 @@ I focus on solving recurring backend problems at scale:
 
 ## 🔥 Featured Project
 
-### 🚀 [Spring Boot API Standard Starter](https://github.com/saul789/api-standard-spring-boot-starter)
+### 🚀 [Spring Boot API Standard Starter](https://github.com/saul789/spring-boot-starter-api-standard)
 
 A plug-and-play Spring Boot starter that standardizes the backbone of your microservices.
 
